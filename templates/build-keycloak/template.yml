@@ -14,7 +14,7 @@ spec:
       type: array
       default: [fullstacks]
     keycloak_image:
-      default: quay.io/keycloak/keycloak:26.8.2@sha256:7e66a96e4739239070aeaf72e4c5decf0f7f682cfc725b9f7ea2b336eaba38b3
+      default: quay.io/keycloak/keycloak:26.8.2@sha256:b12c63c23040beff917078db3d32acfefae21383dc96362cd4b47dd7a9e3ec43
       description: Full Keycloak image reference; use a tag and digest for reproducibility.
     db:
       default: postgres
@@ -145,7 +145,7 @@ spec:
     KEYCLOAK_DOCKERFILE:
       expand: false
       value: |
-        ARG KEYCLOAK_IMAGE=quay.io/keycloak/keycloak:26.8.2@sha256:7e66a96e4739239070aeaf72e4c5decf0f7f682cfc725b9f7ea2b336eaba38b3
+        ARG KEYCLOAK_IMAGE=quay.io/keycloak/keycloak:26.8.2@sha256:b12c63c23040beff917078db3d32acfefae21383dc96362cd4b47dd7a9e3ec43
         FROM ${KEYCLOAK_IMAGE} AS builder
         ARG KC_DB=postgres
         ARG KC_HEALTH_ENABLED=true
